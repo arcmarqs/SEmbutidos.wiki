@@ -1,14 +1,14 @@
 [Home](https://github.com/arcmarqs/SEmbutidos/wiki/Home) | [RaspberryPi](https://github.com/arcmarqs/SEmbutidos/wiki/RaspberryPi)
 # RaspberryPi
 
-**EN**
+**EN** \
 The RaspberryPi is in charge of managing the state of the queue and updating the other components. The RaspberryPi's tasks include: 
 
  * Attributing new tickets upon receiving the request from an Android.
  * Generating the 4 digit pin to validate the ticket on the booth.
  * Sending the 4 digit pin to the arduino.
  * Updating the connected androids on the numbers being attended in the booths.
- * Sending an alert when the number on the booth changes.
+ * Sending an alert when the number attended is close to the android's number.
  * Displaying the numbers being attendend on a monitor.
  * Incrementing the number being attended after signal from the arduino.
 
@@ -23,4 +23,27 @@ GET /getGuicheArray -> Returns an array containing the numbers being attened on 
 GET /getTicket -> Sends a ticket and increments the highest number.
 
 GET /checkIn?guicheNumber=YY&pinCode=XXXX -> Validates the number being attended in the guichet
+``` \
+**PT** \
+O RaspberryPi está encarregue de gerir o estado da fila e atualizar os outros componentes. As suas tarefas incluem: 
+ 
+ * Atribuir novas senhas ao receber um pedido de um android.
+ * Gerar pins de 4 dígitos para validar as senhas no guichet.
+ * Enviar o pin de 4 dígitos para o arduino.
+ * Enviar atualizações aos androids conectados sobre o estado da fila.
+ * Enviar um alerta quando o número está prestes a ser atendido no guichet.
+ * Mostrar os números que estão a ser atendidos num monitor.
+ * Incrementar o número a ser atendido após receber o sinal no arduino.
+
+Para comunicar com os restantes componentes, foram definidos os seguintes endpoints HTTP: 
+```
+GET /getState -> Retorna o estado interno total.
+
+GET /getCurrentNumber -> Retorna o currentNumber do estado interno.
+
+GET /getGuicheArray -> Retorna o guicheArray do estado interno.
+
+GET /getTicket -> Devolve um novo ticket e actualiza o estado interno.
+
+GET /checkIn?guicheNumber=YY&pinCode=XXXX -> Faz check in no guiche número YY com o pin code XXXX e actualiza o estado interno.
 ```
