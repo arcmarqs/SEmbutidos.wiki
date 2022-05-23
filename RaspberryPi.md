@@ -23,8 +23,8 @@ GET /getGuicheArray -> Returns an array containing the numbers being attened on 
 GET /getTicket -> Sends a ticket and increments the highest number.
 
 GET /checkIn?guicheNumber=YY&pinCode=XXXX -> Validates the number being attended in the guichet
-``` \
-**PT** \
+```
+\ **PT** \
 O RaspberryPi está encarregue de gerir o estado da fila e atualizar os outros componentes. As suas tarefas incluem: 
  
  * Atribuir novas senhas ao receber um pedido de um android.
