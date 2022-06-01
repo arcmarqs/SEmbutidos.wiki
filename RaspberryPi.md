@@ -12,6 +12,10 @@ The RaspberryPi is in charge of managing the state of the queue and updating the
  * Displaying the numbers being attendend on a monitor.
  * Incrementing the number being attended after signal from the arduino.
 
+The RaspberryPi is running a flask web application on top of a Gunicorn server with gevent workers. This layout allows the use of multiple threads to handle requests and send events from the server concurrently. To launch the server, you need gunicorn-gevent, flask and flask sse installed. The command is the following: 
+```
+gunicorn -k gevent -b <ip:port> wsgi:app 
+```
 In order to communicate with the other components, the following HTTP endpoints are defined:
 ```
 GET /getState -> Returns the Last number attributed, the current number attended and the booth array.
@@ -34,6 +38,11 @@ O RaspberryPi está encarregue de gerir o estado da fila e atualizar os outros c
  * Enviar um alerta quando o número está prestes a ser atendido no guichet.
  * Mostrar os números que estão a ser atendidos num monitor.
  * Incrementar o número a ser atendido após receber o sinal no arduino.
+
+The RaspberryPi is running a flask web application on top of a Gunicorn server with gevent workers. This layout allows the use of multiple threads to handle requests and send events from the server concurrently. To launch the server, you need gunicorn-gevent, flask and flask sse installed. The command is the following: 
+```
+gunicorn -k gevent -b <ip:port> wsgi:app 
+```
 
 Para comunicar com os restantes componentes, foram definidos os seguintes endpoints HTTP: 
 ```
