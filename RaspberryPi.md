@@ -39,7 +39,8 @@ O RaspberryPi está encarregue de gerir o estado da fila e atualizar os outros c
  * Mostrar os números que estão a ser atendidos num monitor.
  * Incrementar o número a ser atendido após receber o sinal no arduino.
 
-The RaspberryPi is running a flask web application on top of a Gunicorn server with gevent workers. This layout allows the use of multiple threads to handle requests and send events from the server concurrently. To launch the server, you need gunicorn-gevent, flask and flask sse installed. The command is the following: 
+O RaspberryPi está a correr uma WebApp de flask em cima de um servidor Gunicorn com workers gevent. Esta configuração permite responder a pedidos e enviar server events concorrentemente. Para correr o servidor é necessário instalar o Gunicorn, flask e flask-sse, com o seguinte comando:
+ 
 ```
 gunicorn -k gevent -b <ip:port> wsgi:app 
 ```
