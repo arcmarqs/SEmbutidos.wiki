@@ -1,4 +1,4 @@
-[Home](https://github.com/arcmarqs/SEmbutidos/wiki/Home) | [RaspberryPi] (https://github.com/arcmarqs/SEmbutidos/wiki/RaspberryPi)
+[Home](https://github.com/arcmarqs/SEmbutidos/wiki/Home)|[RaspberryPi](https://github.com/arcmarqs/SEmbutidos/wiki/RaspberryPi)|[Arduino](https://github.com/arcmarqs/SEmbutidos/wiki/Arduino)
 # Sistemas Embutidos (CC4040)
 
 ## **Filas de Espera ‹‹‹‹ 🧍🧍🧍**
