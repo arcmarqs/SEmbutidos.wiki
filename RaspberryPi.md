@@ -26,7 +26,7 @@ GET /getGuicheArray -> Returns an array containing the numbers being attened on 
 
 GET /getTicket -> Sends a ticket and increments the highest number.
 
-GET /checkIn?guicheNumber=YY&pinCode=XXXX -> Validates the number being attended in the guichet
+GET /nextClient/guichetId=<0,1> -> Puts the next number in the booth with id <0,1>
 ```
 **PT** \
 O RaspberryPi está encarregue de gerir o estado da fila e atualizar os outros componentes. As suas tarefas incluem: 
@@ -55,5 +55,5 @@ GET /getGuicheArray -> Retorna o guicheArray do estado interno.
 
 GET /getTicket -> Devolve um novo ticket e actualiza o estado interno.
 
-GET /checkIn?guicheNumber=YY&pinCode=XXXX -> Faz check in no guiche número YY com o pin code XXXX e actualiza o estado interno.
+GET /nextClient/guichetId=<0,1> -> Coloca o proximo número a ser atendido no guichet com id <0,1>
 ```
