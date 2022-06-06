@@ -10,12 +10,12 @@ The arduino must also validate the pin by comparing it with the pin typed by the
 
 After a consumer leaves the booth, the booth operator can press the UP button on the LCD shield to send another "nextClient" request to the server.
 
-If there are no avaliable tickets when a "nextClient" is requested, the arduino's "insert password" message will be blank until a request that returns a ticket is completed.
+If there is no next element in the queue, the person responsible for the window does not call the next customer.
 
 **PT**
 
 O arduino está encarregue de gerir a fila através de pedidos "nextClient" ao servidor, estes pedidos são feitos quando é premido botão UP do lcd. O pedido "nextClient" recebe como input o número do guichet (guichetId= <0,1>) e devolve o próximo número na fila, em conjunto com o respetivo pin de validação. 
-Caso não exista um próximo elemento na fila, o LCD ficará sem texto até que seja feito um pedido que devolva um elemento válido. 
+Caso não exista um próximo elemento na fila,o responsável pelo guiché não chama o próximo cliente. 
 
 O arduino está também encarregue de validar o pin recebido, comparando-o com o pin inserido pelo consumidor no keypad.
 
