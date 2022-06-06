@@ -5,8 +5,11 @@
 **EN**
 
 The arduino is in charge of managing the queue by making "nextTicket" requests to the server by pressing the UP button on the LCD. This type of request takes the id of the arduino(that represents the booth number) and returns a json containing the next number for that booth and the respective validation code.
+
 The arduino must also validate the pin by comparing it with the pin typed by the consumer on the keypad, printing right or wrong in the LCD according to the validation. 
+
 After a consumer leaves the booth, the booth operator can press the UP button on the LCD shield to send another "nextTicket" request to the server.
+
 If there are no avaliable tickets when a "nextTicket" is requested, the arduino's "insert password" message will be blank until a request that returns a ticket is completed.
 
 **PT**
